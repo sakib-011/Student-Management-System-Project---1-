@@ -1,0 +1,87 @@
+act141::introduction to accounting::3
+cse141::computer fundamentals::3
+cse161::programming language i::3
+cse162::programming language i lab::1
+cse181::discrete mathematics::3
+cse241::data structures::3
+cse242::data structures lab::1
+cse261::numerical methods::3
+cse263::digital logic design::3
+cse264::digital logic design lab::1
+cse265::algorithm::3
+cse266::algorithm lab::1
+cse281::introduction to programming language ii (java)::3
+cse282::introduction to programming language ii (java) lab::1
+cse341::computer networking::3
+cse342::computer networking lab::1
+cse343::computer architecture::3
+cse345::information system design & software engineering::3
+cse346::information system design & software engineering lab::1
+cse347::advanced networking::3
+cse348::advanced networking lab::1
+cse349::mathematical analysis for computer science (theory)::3
+cse351::advanced java::3
+cse352::advanced java lab::1
+cse353::introduction to data mining::3
+cse355::image processing::3
+cse359::graph theory::3
+cse361::operating systems::3
+cse362::operating systems lab::1
+cse363::microprocessor design & assembly language programming::3
+cse364::microprocessor design & assembly language programming lab::1
+cse365::artificial intelligence::3
+cse375::advanced algorithm::3
+cse376::advanced algorithm lab::1
+cse381::introduction to embedded systems::3
+cse382::introduction to embedded systems lab::1
+cse383::database design::3
+cse384::database design lab::1
+cse441::theory of computing::3
+cse443::computer graphics & animation::3
+cse444::computer graphics & animation lab::1
+cse445::smart device app development::3
+cse457::advanced embedded systems::3
+cse458::advanced embedded systems lab::1
+cse459::research methodology::3
+cse465::parallel and distributed computing::3
+cse466::parallel and distributed computing lab::1
+cse467::e-commerce & e-governance::3
+cse469::compiler construction::3
+cse471::web and internet programming::3
+cse472::web and internet programming lab::1
+cse473::software development and project management::3
+cse474::software development and project management lab::1
+cse475::management information system::3
+cse477::cloud computing::3
+cse479::cryptography & network security::3
+cse489::internship::3
+cse491::project::3
+eco461::introduction to economics::3
+eee181::electrical circuits design i::3
+eee182::electrical circuits design i lab::1
+eee241::electronic devices & circuits i::3
+eee242::electronic devices & circuits i lab::1
+eee425::vlsi design::3
+eee456::vlsi design lab::1
+eng101::basic english skills::3
+eng102::intermediate english skills::3
+eng103::advanced english skills::3
+eng105::public speaking::3
+ete281::communication theory::3
+ete282::communication lab::1
+ete357::telecommunication engineering::3
+ete358::telecommunication engineering lab::1
+ete399::digital communication::3
+ete451::digital signal processing::3
+ete452::digital signal processing lab::1
+mat009::remedial mathematics::0
+mat141::differential & integral calculus::3
+mat161::coordinate geometry and vector analysis::3
+mat241::complex variables and transforms (laplace & fourier)::3
+mat261::linear algebra and matrices::3
+mgt281::introduction to business & management::3
+phy161::physics i::3
+phy181::physics ii::3
+phy182::physics ii lab::1
+soc341::engineering ethics::3
+sta281::statistical methods & probability::3
